@@ -64,3 +64,21 @@ python nlp_ticket_classification.py
 - **Hierarchical labels** — first level (5 categories) + second level (e.g. `bug/mobile`, `bug/api`)
 - **MLflow tracking** — F1 per category tracked per retrain to detect drift
 - **Spark Structured Streaming** — classify tickets in real-time with model served from MLflow
+
+## Exemplos de Uso
+
+### Instalação
+```bash
+uv venv && uv pip install -r requirements.txt
+```
+
+### Executar
+```bash
+# veja o README ou os arquivos principais do projeto
+```
+
+### Benchmark
+<!-- TODO: adicionar métricas de desempenho -->
+
+### Caso Real
+<!-- TODO: adicionar caso real de aplicação -->
