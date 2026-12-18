@@ -65,20 +65,11 @@ python nlp_ticket_classification.py
 - **MLflow tracking** — F1 per category tracked per retrain to detect drift
 - **Spark Structured Streaming** — classify tickets in real-time with model served from MLflow
 
-## Exemplos de Uso
+## Usage
 
-### Instalação
 ```bash
 uv venv && uv pip install -r requirements.txt
+.venv/bin/python nlp_ticket_classification.py
 ```
 
-### Executar
-```bash
-# veja o README ou os arquivos principais do projeto
-```
-
-### Benchmark
-<!-- TODO: adicionar métricas de desempenho -->
-
-### Caso Real
-<!-- TODO: adicionar caso real de aplicação -->
+The script builds the 330-ticket corpus, runs 5-fold CV and prints the test report shown in Results above (LinearSVC with TF-IDF 1-2 grams, test F1-macro 0.898, accuracy 90.9%).
