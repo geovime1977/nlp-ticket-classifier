@@ -6,6 +6,7 @@ Subir:
 """
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 import joblib
 import numpy as np
@@ -70,3 +71,9 @@ def classificar(ticket: TicketIn):
         ranking=ranking,
         revisar_humano=top_conf < 0.5,
     )
+
+
+@app.get("/", include_in_schema=False)
+def inicio():
+    """A API não tem tela própria: a raiz leva à página de testes."""
+    return RedirectResponse("/docs")
